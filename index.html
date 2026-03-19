@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Online 3D Designing Class</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #0f172a;
+            color: white;
+            scroll-behavior: smooth;
+        }
+
+        /* HEADER */
+        header {
+            background: #06001a;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 8px 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 60px 15px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .hero p {
+            font-size: 16px;
+        }
+
+        /* BUTTON */
+        button {
+            background: #38bdf8;
+            border: none;
+            padding: 14px 20px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #263942;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 50px 15px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        /* CARD */
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        /* CONTACT BUTTONS */
+        .contact-buttons {
+            margin-top: 15px;
+        }
+
+        .contact-buttons a {
+            display: inline-block;
+            margin: 5px;
+            background: #22c55e;
+            padding: 10px 15px;
+            border-radius: 6px;
+            text-decoration: none;
+            color: white;
+        }
+
+        .contact-buttons a.call {
+            background: #3b82f6;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+            margin-top: 40px;
+        }
+
+        /* FLOAT BUTTON */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 15px;
+            right: 15px;
+            background: #22c55e;
+            color: white;
+            padding: 12px 14px;
+            border-radius: 50px;
+            font-size: 14px;
+            text-decoration: none;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        /* MOBILE FIX */
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 26px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            nav a {
+                display: block;
+                margin: 6px 0;
+            }
+
+            button {
+                width: 100%;
+            }
+
+            .contact-buttons a {
+                display: block;
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h2>3D Design Class</h2>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#schedule">Schedule</a>
+            <a href="#requirements">Requirements</a>
+            <a href="#register">Register</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Online 3D Designing Class</h1>
+        <p>Learn 3D modelling and basic web development</p>
+        <p>Using Onshape and HTML</p>
+
+        <button onclick="openForm()">Register Now</button>
+    </section>
+
+    <section id="about">
+        <h2>About The Class</h2>
+
+        <div class="card">
+            <p>This program teaches students how to design 3D models using Onshape and how to create simple webpages
+                using HTML.</p>
+
+            <p>Assignments will be given after most classes and reviewed in the next lesson.</p>
+
+            <p><strong>Start Date:</strong> March 24, 2026</p>
+            <p><strong>End Date:</strong> May 9, 2026</p>
+            <p><strong>Platform:</strong> Google Meet</p>
+            <p><strong>Fee:</strong> 150 GHC</p>
+        </div>
+    </section>
+
+    <section id="schedule">
+        <h2>Class Schedule</h2>
+
+        <div class="card">
+            <p>Tuesday — 7:00 PM to 9:00 PM</p>
+            <p>Thursday — 7:00 PM to 9:00 PM</p>
+            <p>Saturday — 7:30 PM to 9:30 PM</p>
+        </div>
+    </section>
+
+    <section id="requirements">
+        <h2>Requirements</h2>
+
+        <div class="card">
+            <ul>
+                <li>Age: 13 – 18 years</li>
+                <li>Laptop</li>
+                <li>Email address</li>
+                <li>Stable internet connection</li>
+            </ul>
+
+            <p>Note: Onshape runs in a browser so no download is required.</p>
+        </div>
+    </section>
+
+    <section id="register">
+        <h2>Registration</h2>
+
+        <div class="card">
+            <p><strong>Fee:</strong> 150 GHS</p>
+            <p><strong>Mobile Money:</strong> 0597804252</p>
+            <p><strong>Payment Deadline:</strong> 21st March 2026</p>
+
+            <p><strong>Important:</strong> Use your <b>name as the payment reference</b>.</p>
+            <p>Immediately <b>text or call after payment</b> to confirm your registration.</p>
+
+            <button onclick="openForm()">Open Registration Form</button>
+
+            <div class="contact-buttons">
+                <a href="https://wa.me/233597804252">Text on WhatsApp</a>
+                <a class="call" href="tel:+233597804252">Call</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Online 3D Designing Class © 2026</p>
+    </footer>
+
+    <!-- FLOAT BUTTON (MOVED OUTSIDE) -->
+    <a class="whatsapp-float" href="https://wa.me/233597804252" target="_blank">
+        Chat on WhatsApp
+    </a>
+
+    <script>
+        function openForm() {
+            window.open("https://docs.google.com/forms/d/e/1FAIpQLSfBKAT0L3xvnnzNlJkEHKL0BT-7CjS18gjfU3r-5P7NFhe9Yg/viewform?usp=publish-editor", "_blank");
+        }
+    </script>
+
+</body>
+
+</html>
